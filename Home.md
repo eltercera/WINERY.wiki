@@ -1,0 +1,130 @@
+# 1. Introducción #
+asfasdfasdfsadfas sadf sadfsadf sad fsadf
+***
+: sdfsdfsdf
+: ## 1.1. Propósito ##
+
+## Alcance ##
+
+## Definiciones, Acrónimos y Abreviaciones ##
+
+## Referencias ##
+
+## Resumen ##
+
+# Descripción general #
+
+## Perspectiva del producto ##
+
+## Funciones del producto ##
+
+## Características de los usuarios ##
+
+## Restricciones ##
+
+## Suposiciones y dependencias ##
+
+# Especificación de requerimientos #
+
+## Módulos del sistema ##
+
+Aquí describimos un poco la división de los módulos + Links a cada módulo
+
+### BackOffice - Módulo 1: Módulo de ingreso, gestión de usuarios y seguridad. ###
+
+#### Propósito ####
+
+#### Requerimientos funcionales ####
+
+#### Requerimientos no funcionales ####
+
+#### Casos de uso ####
+
+
+
+### BackOffice - Módulo 2: Módulo para la gestión de restaurantes, comensales, mesas y geoposición. ###
+
+#### Propósito ####
+
+#### Requerimientos funcionales ####
+
+#### Requerimientos no funcionales ####
+
+#### Casos de uso ####
+
+### BackOffice - Módulo 3: Módulo para la gestión de menú, recomendaciones y precios. ###
+
+#### Propósito ####
+
+#### Requerimientos funcionales ####
+
+#### Requerimientos no funcionales ####
+
+#### Casos de uso ####
+
+### BackOffice - Módulo 4: Módulo para la gestión de caja. ###
+
+#### Propósito ####
+
+#### Requerimientos funcionales ####
+
+#### Requerimientos no funcionales ####
+
+#### Casos de uso ####
+
+### FrontOffice - Módulo 1: Módulo para el registro y autenticación de usuarios. ###
+
+#### Propósito ####
+
+#### Requerimientos funcionales ####
+
+#### Requerimientos no funcionales ####
+
+#### Casos de uso ####
+
+### FrontOffice - Módulo 2: Módulo para el registro de restaurantes favoritos. ###
+
+#### Propósito ####
+
+#### Requerimientos funcionales ####
+
+#### Requerimientos no funcionales ####
+
+#### Casos de uso ####
+
+### FrontOffice - Módulo 3: Módulo para la búsqueda de restaurantes. ###
+
+#### Propósito ####
+
+#### Requerimientos funcionales ####
+
+#### Requerimientos no funcionales ####
+
+#### Casos de uso ####
+
+### FrontOffice - Módulo 4: Módulo de reserva de mesa y arribo al restaurante. ###
+
+#### Propósito ####
+
+#### Requerimientos funcionales ####
+
+#### Requerimientos no funcionales ####
+
+#### Casos de uso ####
+
+### FrontOffice - Módulo 5: Módulo para la gestión y pago de órdenes. ###
+
+#### Propósito ####
+
+#### Requerimientos funcionales ####
+
+#### Requerimientos no funcionales ####
+
+#### Casos de uso ####
+
+# Apéndices #
+
+Diagramas de casos de uso
+
+
+
