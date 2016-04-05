@@ -5,7 +5,7 @@ asfasdfasdfsadfas sadf sadfsadf sad fsadf
 : ## 1.1. Propósito ##
 
 ## Alcance ##
-![Imagen](images/prueba.png)
+![Imagen](/images/prueba.png)
 ## Definiciones, Acrónimos y Abreviaciones ##
 
 ## Referencias ##
