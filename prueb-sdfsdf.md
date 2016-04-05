@@ -1,5 +1,5 @@
  
-# Descripción general #
+# Descripción - general #
 
 ## Perspectiva del producto ##
 
