@@ -1,7 +1,8 @@
 | ID | Requerimiento | Prioridad |
-|:--:|:-------------:|-----------|
-| FONDA_RF_BO_1_1 | El sistema debera ... | < Alta | Media |Baja >|
-| FONDA_RF_BO_1_2 | El sistema debera ... | < Alta | Media |Baja >|
+|:--:|:--------------|:---------:|
+| FONDA_RF_BO_1_1 | El sistema deberá ... | Alta |
+| FONDA_RF_BO_1_2 | El sistema deberá ... | Media |
+| FONDA_RF_BO_1_3 | El sistema deberá ... | Baja |
 
 Para efectos de este documento se establecen los siguientes estandardizares para la identificación de  requerimientos y casos de usos.
 
