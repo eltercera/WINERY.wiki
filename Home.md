@@ -1,5 +1,5 @@
-| ID | Requerimiento | Prioridad |
-|:--:|:--------------|:---------:|
+| Identificador | Requerimiento | Prioridad |
+|:-------------:|:--------------|:---------:|
 | FONDA_RF_BO_1_1 | El sistema deberá ... | Alta |
 | FONDA_RF_BO_1_2 | El sistema deberá ... | Media |
 | FONDA_RF_BO_1_3 | El sistema deberá ... | Baja |
