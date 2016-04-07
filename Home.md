@@ -1,9 +1,7 @@
-| ID | Prioridad | Requerimiento|
-|:--:|:---------:|-------|
-| FONDA_RF_FO_1_1 | Alta| asdlkasj dasjd lñkasjd ñlaskjakjfhdsklfjns dakjnsaljdkfn ksjadf sadfsdfs daf sdf sadf sadf sadf sadf sadf sadf sdaf |
-| FONDA_FO_1_1 | Alta| asdlkasj dasjd lñkasjd ñlaskjakjfhdsklfjns dakjnsaljdkfn ksjadf sadfsdfs daf sdf sadf sadf sadf sadf sadf sadf sdaf |
-| FONDA_FO_1_1 | Alta| asdlkasj dasjd lñkasjd ñlaskjakjfhdsklfjns dakjnsaljdkfn ksjadf sadfsdfs daf sdf sadf sadf sadf sadf sadf sadf sdaf |
-| FONDA_FO_1_1 | Alta| asdlkasj dasjd lñkasjd ñlaskjakjfhdsklfjns dakjnsaljdkfn ksjadf sadfsdfs daf sdf sadf sadf sadf sadf sadf sadf sdaf |
+| ID | Requerimiento | Prioridad |
+|:--:|:-------------:|-----------|
+| FONDA_RF_BO_1_1 | El sistema debera ... | < Alta | Media |Baja >|
+| FONDA_RF_BO_1_2 | El sistema debera ... | < Alta | Media |Baja >|
 
 Para efectos de este documento se establecen los siguientes estandardizares para la identificación de  requerimientos y casos de usos.
 
