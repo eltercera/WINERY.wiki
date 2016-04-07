@@ -1,158 +1,68 @@
+| :---: | ----- |
+| names | tom |
+| names | jerry |
+| film  | cartoon |
+
+|[3.1.4 BackOffice - Módulo 4](SRS-BO-Modulo-4)|[Índice](SRS-Index)|[3.1.6 FrontOffice - Módulo 2](SRS-FO-Modulo-2)|
+|----------------------------------------------|-------------------|-----------------------------------------------|
+--------------------------------------------------------------------------------------------------------------------
+
+###3.1.5 FrontOffice - Módulo 1: Módulo para el registro y autenticación de usuarios###
+
+####3.1.5.1 Propósito####
+
+Este módulo proveerá al usuario los medios para registrar una cuenta de usuario, ingresar en la aplicación con dicha cuenta y modificar los datos de su perfil. También proveerá al sistema los mecanismo de autenticación y validación de los usuarios. 
+
+####3.1.5.2 Requerimientos funcionales####
+
 | Identificador | Requerimiento | Prioridad |
 |:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_1_1 | El sistema deberá ... | Alta |
-| FONDA_RF_BO_1_2 | El sistema deberá ... | Media |
-| FONDA_RF_BO_1_3 | El sistema deberá ... | Baja |
-| FONDA_RF_BO_1_3 | El sistema deberá ldgldfglkj dflgjdflñ kgjdslfñkgdksjgnsejngsdkfngdskfjg fdsg dsf | Baja |
-
-Para efectos de este documento se establecen los siguientes estandardizares para la identificación de  requerimientos y casos de usos.
-
-Cada identificador es único y debe cumplir con la siguiente estructura. 
-
-*FONDA_\< RF | RNF | CU \>\_\< FO | BO \>\_\< M \>\_\< N\>*
-
-En donde :
-
-*  *FONDA:* es una constante e identifica al producto.
-* *\< RF | RNF | CU \>* : representa que es lo que se esta identificando.
- *  *RF:* Requerimiento funcional.
- *  *RNF:* Requerimiento no funcional.
- *  *CU:* Caso de uso.
-* *\< FO | BO \>:* Representa Representa al sub-sistema al que pertence.
- * *FO:* FrontOffice.
- * *BK:* BackOffice.
-* *\< M \>:* Número del módulo al que pertenece.
-* *\< N \>:* Número identificador.
-
-
-
-# 1. Introducción #
-asfasdfasdfsadfas sadf sadfsadf sad fsadf
-***
-: sdfsdfsdf
-: ## 1.1. Propósito ##
-
-## Alcance ##
-![Imagen](wiki/images/prueba.png)
-## Definiciones, Acrónimos y Abreviaciones ##
-
-## Referencias ##
-
-## Resumen ##
-
-# Descripción general #
-
-## Perspectiva del producto ##
-
-## Funciones del producto ##
-
-## Características de los usuarios ##
-
-## Restricciones ##
-
-## Suposiciones y dependencias ##
-
-# Especificación de requerimientos #
-
-## Módulos del sistema ##
-
-Aquí describimos un poco la división de los módulos + Links a cada módulo
-
-### BackOffice - Módulo 1: Módulo de ingreso, gestión de usuarios y seguridad. ###
-
-#### Propósito ####
-
-#### Requerimientos funcionales ####
-
-#### Requerimientos no funcionales ####
-
-#### Casos de uso ####
-
-
-
-### BackOffice - Módulo 2: Módulo para la gestión de restaurantes, comensales, mesas y geoposición. ###
-
-#### Propósito ####
-
-#### Requerimientos funcionales ####
-
-#### Requerimientos no funcionales ####
-
-#### Casos de uso ####
-
-### BackOffice - Módulo 3: Módulo para la gestión de menú, recomendaciones y precios. ###
-
-#### Propósito ####
-
-#### Requerimientos funcionales ####
-
-#### Requerimientos no funcionales ####
-
-#### Casos de uso ####
-
-### BackOffice - Módulo 4: Módulo para la gestión de caja. ###
-
-#### Propósito ####
-
-#### Requerimientos funcionales ####
-
-#### Requerimientos no funcionales ####
-
-#### Casos de uso ####
-
-### FrontOffice - Módulo 1: Módulo para el registro y autenticación de usuarios. ###
-
-#### Propósito ####
-
-#### Requerimientos funcionales ####
-
-#### Requerimientos no funcionales ####
-
-#### Casos de uso ####
-
-### FrontOffice - Módulo 2: Módulo para el registro de restaurantes favoritos. ###
-
-#### Propósito ####
-
-#### Requerimientos funcionales ####
-
-#### Requerimientos no funcionales ####
-
-#### Casos de uso ####
-
-### FrontOffice - Módulo 3: Módulo para la búsqueda de restaurantes. ###
-
-#### Propósito ####
-
-#### Requerimientos funcionales ####
-
-#### Requerimientos no funcionales ####
-
-#### Casos de uso ####
-
-### FrontOffice - Módulo 4: Módulo de reserva de mesa y arribo al restaurante. ###
-
-#### Propósito ####
-
-#### Requerimientos funcionales ####
-
-#### Requerimientos no funcionales ####
-
-#### Casos de uso ####
-
-### FrontOffice - Módulo 5: Módulo para la gestión y pago de órdenes. ###
-
-#### Propósito ####
-
-#### Requerimientos funcionales ####
-
-#### Requerimientos no funcionales ####
-
-#### Casos de uso ####
-
-# Apéndices #
-
-Diagramas de casos de uso
-
-
-
+| FONDA_RF_FO_1_1 | El sistema deberá ... | Alta |
+| FONDA_RF_FO_1_2 | El sistema deberá ... | Media |
+| FONDA_RF_FO_1_3 | El sistema deberá ... | Baja |
+
+####3.1.5.3 Casos de uso####
+
+| Identificador | FONDA_RF_CU_1_1 |
+|-------------:|:------------|
+| Caso de uso | Nombre el caso de uso |
+| **Precondición** | Condición 1 del caso de uso.<br> Confición 2 del caso de uso |
+| **Condición final de éxito** | Descripción de la conficion final de éxito |
+| **Condición Final de Fallo** | Descripción de la conficion final de fallo
+| **Actor(es) Primario(s)** | Actor 1<br>Actor 2 |
+| Disparador | El usuario ingresa a la página. |
+
+##### Escenario Principal de Éxito 
+* 1. Paso 1.
+* 2. Paso 2.
+* 3. Paso 3. El Caso de uso termina.
+
+##### Extensiones
+* 2.1 Extension 1 del paso 2.
+ * 2.1.1 Paso 1
+ * 2.1.2 Paso 2
+* 2.2 Extension 2 del paso 2.
+ * 2.2.1 Paso 1
+
+
+
+| Identificador | FONDA_RF_CU_1_1 |
+|-------------:|:------------|
+| Caso de uso | Nombre el caso de uso |
+| **Precondición** | Condición 1 del caso de uso.<br> Confición 2 del caso de uso |
+| **Condición final de éxito** | Descripción de la conficion final de éxito |
+| **Condición Final de Fallo** | Descripción de la conficion final de fallo
+| **Actor(es) Primario(s)** | Actor 1<br>Actor 2 |
+| Disparador | El usuario ingresa a la página. |
+
+##### Escenario Principal de Éxito 
+* 1. Paso 1.
+* 2. Paso 2.
+* 3. Paso 3. El Caso de uso termina.
+
+##### Extensiones
+* 2.1 Extension 1 del paso 2.
+ * 2.1.1 Paso 1
+ * 2.1.2 Paso 2
+* 2.2 Extension 2 del paso 2.
+ * 2.2.1 Paso 1
