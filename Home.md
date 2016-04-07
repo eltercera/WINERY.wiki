@@ -3,6 +3,7 @@
 | FONDA_RF_BO_1_1 | El sistema deberá ... | Alta |
 | FONDA_RF_BO_1_2 | El sistema deberá ... | Media |
 | FONDA_RF_BO_1_3 | El sistema deberá ... | Baja |
+| FONDA_RF_BO_1_3 | El sistema deberá ldgldfglkj dflgjdflñ kgjdslfñkgdksjgnsejngsdkfngdskfjg fdsg dsf | Baja |
 
 Para efectos de este documento se establecen los siguientes estandardizares para la identificación de  requerimientos y casos de usos.
 
